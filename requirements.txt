@@ -1,0 +1,12 @@
+langchain~=1.2.12
+langchain-core~=1.2.19
+langchain-openai~=1.1.11
+langgraph~=1.1.2
+langchain-community~=0.4.1
+langsmith~=0.6.0
+fastapi~=0.116.1
+uvicorn~=0.35.0
+python-dotenv~=1.1.1
+langgraph-checkpoint-postgres
+psycopg[binary]
+langchain-tavily

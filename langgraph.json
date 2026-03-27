@@ -1,0 +1,7 @@
+{
+  "dependencies": ["./"],
+  "graphs": {
+    "base_agent": "./langsmith/graph_for_langstdio.py:base_agent"
+  },
+  "env": ".env"
+}
